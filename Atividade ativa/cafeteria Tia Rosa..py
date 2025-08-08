@@ -53,10 +53,10 @@ pedidos = []
 def fazer_pedido():
     if len(clientes) == 0:
         print("Nenhum cliente cadastrado.\n")
-        return
+        
     if len(produtos) == 0:
         print("Nenhum produto cadastrado.\n")
-        return
+        
 
     # Escolher cliente
     print("Escolha o cliente:")
@@ -90,7 +90,7 @@ def fazer_pedido():
    
     if len(carrinho) == 0:
         print("Nenhum produto foi escolhido.\n")
-        return
+        
 
     # Criando o pedido
     pedido = {
